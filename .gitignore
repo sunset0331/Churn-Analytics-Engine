@@ -1,0 +1,48 @@
+# === Python / Byte-compiled ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# === Virtual environments ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Jupyter Notebooks ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === Model artifacts (large binaries) ===
+outputs/models/*.pkl
+
+# === Data (never commit raw data) ===
+data/raw/
+data/processed/
+
+# === Kaggle credentials ===
+kaggle.json
+.kaggle/
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+*.swp
+
+# === IDE ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === Logs & temp ===
+*.log
+*.tmp
+*.bak
+
+# === Outputs (charts/insights are OK to commit, models are not) ===
+# outputs/charts/ — keep (generated plots)
+# outputs/metrics/ — keep (JSON metrics)
+# outputs/insights/ — keep (threshold analysis, SHAP meta)
+outputs/models/  # exclude large .pkl files
